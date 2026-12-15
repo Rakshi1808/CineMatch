@@ -11,7 +11,7 @@
 
 **A full-stack movie recommendation engine powered by Cosine Similarity, FastAPI, and Streamlit.**
 
-![CineMatch Banner](img/movie-recommendation-system.jpg)
+![CineMatch Banner](img/cinematch-banner.png)
 
 </div>
 
